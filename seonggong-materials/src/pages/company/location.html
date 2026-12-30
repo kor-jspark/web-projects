@@ -1,0 +1,17 @@
+<div class="map">
+	<iframe src="https://maps.google.com/maps?q={{addressUrl}}&amp;z=15&amp;hl=ko&amp;output=embed" title="{{name}} 위치 지도" loading="lazy" referrerpolicy="no-referrer"></iframe>
+</div>
+<div class="map_btns">
+	<a class="btn_line" href="https://map.naver.com/p/search/{{addressUrl}}" target="_blank" rel="noopener">네이버 지도에서 보기</a>
+	<a class="btn_line" href="https://map.kakao.com/?q={{addressUrl}}" target="_blank" rel="noopener">카카오맵에서 보기</a>
+</div>
+<table class="info_tb">
+	<caption class="blind">오시는길 안내</caption>
+	<tbody>
+		<tr><th scope="row">주소</th><td>{{address}}</td></tr>
+		<tr><th scope="row">전화</th><td><a href="tel:{{tel}}">{{tel}}</a></td></tr>
+		<tr><th scope="row">팩스</th><td>{{fax}}</td></tr>
+		<tr><th scope="row">이메일</th><td><a href="mailto:{{email}}">{{email}}</a></td></tr>
+		<tr><th scope="row">방문 안내</th><td>방문하시기 전에 전화로 일정을 확인해 주세요.</td></tr>
+	</tbody>
+</table>

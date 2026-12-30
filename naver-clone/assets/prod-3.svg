@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="모던 화이트 무선 미니 가습기">
+  <defs>
+    <linearGradient id="studio3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcfdfc"/><stop offset="1" stop-color="#e8eeee"/>
+    </linearGradient>
+    <linearGradient id="body3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e2e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="url(#studio3)"/>
+  <path d="M0 124h160v36H0z" fill="#dfe7e7"/>
+  <ellipse cx="80" cy="130" rx="54" ry="8" fill="#93a5a5" opacity=".25"/>
+
+  <!-- mist -->
+  <g fill="none" stroke="#9fd8d2" stroke-linecap="round" opacity=".9">
+    <path d="M66 42c-7-8 4-12 0-21M80 40c-8-9 5-13 1-24M94 42c-7-8 4-12 0-21" stroke-width="4"/>
+    <path d="M58 34c-5-6 3-9 0-15M102 34c-5-6 3-9 0-15" stroke-width="3" opacity=".65"/>
+  </g>
+  <g fill="#c9efec"><circle cx="62" cy="26" r="2.4"/><circle cx="86" cy="20" r="2.8"/><circle cx="104" cy="28" r="2.2"/></g>
+
+  <!-- humidifier -->
+  <g>
+    <rect x="46" y="52" width="68" height="74" rx="18" fill="url(#body3)" stroke="#b9c8c8" stroke-width="1.4"/>
+    <ellipse cx="80" cy="55" rx="25" ry="8" fill="#eef5f5" stroke="#b9c8c8"/>
+    <ellipse cx="80" cy="55" rx="13" ry="4.5" fill="#bfe2de"/>
+    <rect x="60" y="74" width="40" height="8" rx="4" fill="#1f9d8a"/>
+    <circle cx="80" cy="99" r="11" fill="#fff" stroke="#a9c2c2" stroke-width="1.4"/>
+    <path d="M74 99h12M80 93v12" stroke="#1f9d8a" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="80" y="121" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="700" fill="#6d8585" letter-spacing="2">MINI MIST</text>
+    <path d="M55 62v54" stroke="#fff" stroke-width="5" opacity=".8" stroke-linecap="round"/>
+  </g>
+  <!-- wireless detail: charging dots / base -->
+  <rect x="40" y="124" width="80" height="7" rx="3.5" fill="#c7d4d4"/>
+  <circle cx="72" cy="127.5" r="1.8" fill="#1f9d8a"/><circle cx="80" cy="127.5" r="1.8" fill="#9fd8d2"/><circle cx="88" cy="127.5" r="1.8" fill="#d4e4e4"/>
+  <g fill="#8fb8b4"><circle cx="28" cy="66" r="2"/><circle cx="134" cy="82" r="2"/><circle cx="126" cy="48" r="1.6"/></g>
+</svg>

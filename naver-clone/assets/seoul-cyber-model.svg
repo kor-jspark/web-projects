@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 90" role="img" aria-label="밝은 대학생 모델과 초록 A 뱃지">
+  <defs>
+    <linearGradient id="sweater" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#28b779"/><stop offset="1" stop-color="#087a55"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b442e"/><stop offset="1" stop-color="#2d1b15"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20c997"/><stop offset="1" stop-color="#00875f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- friendly university student -->
+  <g>
+    <!-- long hair behind shoulders -->
+    <path d="M35 18c-4 18-3 34 4 48l17 4V18zM69 18c5 18 4 34-3 48l-15 4V18z" fill="url(#hair)"/>
+    <!-- torso -->
+    <path d="M34 58c6-8 13-11 18-11s12 3 18 11l5 32H29z" fill="url(#sweater)"/>
+    <path d="M43 48c3 5 6 7 9 7s6-2 9-7l-3 12H46z" fill="#eaf7f0"/>
+    <path d="M34 64c-8 4-13 10-15 18 6 2 12 1 17-3zM70 64c8 4 13 10 15 18-6 2-12 1-17-3z" fill="#0a8a5f"/>
+    <!-- book held in front -->
+    <path d="M38 73h28l3 13H35z" fill="#fffdf5"/>
+    <path d="M52 73v13" stroke="#d7e5dd" stroke-width="2"/>
+    <path d="M41 78h7M41 82h7M56 78h8M56 82h8" stroke="#6dbb98" stroke-width="2" stroke-linecap="round"/>
+    <!-- neck and face -->
+    <path d="M47 40h10v12c-3 3-7 3-10 0z" fill="#efbda0"/>
+    <ellipse cx="52" cy="28" rx="19" ry="21" fill="#ffd3b6"/>
+    <!-- hair -->
+    <path d="M32 29c-1-14 8-23 20-23s21 9 20 23c-1 4-3 6-5 5-1-8-4-14-8-17-6-4-15-3-20 2-3 3-4 8-4 14-2 1-3-1-3-4z" fill="url(#hair)"/>
+    <path d="M38 14c5-5 12-7 19-5" stroke="#9b6a4a" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".8"/>
+    <!-- friendly face -->
+    <path d="M40 28q3-2 6 0M58 28q3-2 6 0" stroke="#4a2d20" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <circle cx="43" cy="32" r="2.1" fill="#2b1b16"/><circle cx="61" cy="32" r="2.1" fill="#2b1b16"/>
+    <circle cx="43.8" cy="31.2" r=".7" fill="#fff"/><circle cx="61.8" cy="31.2" r=".7" fill="#fff"/>
+    <path d="M46 40c3 3 9 3 12 0" stroke="#b9634d" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="38" cy="37" rx="4" ry="2.2" fill="#ff9d8a" opacity=".55"/>
+    <ellipse cx="66" cy="37" rx="4" ry="2.2" fill="#ff9d8a" opacity=".55"/>
+    <!-- small earrings / sparkle -->
+    <circle cx="33" cy="35" r="1.6" fill="#ffd166"/><circle cx="71" cy="35" r="1.6" fill="#ffd166"/>
+  </g>
+
+  <g fill="#ffc94d">
+    <path d="M88 18l1.8 4.5L94 24l-4.2 1.5L88 30l-1.8-4.5L82 24l4.2-1.5z"/>
+    <path d="M22 30l1.2 3 3 .8-2.8 1.2-1.4 3-1.2-3L18 33.8l3-.8z" opacity=".85"/>
+  </g>
+
+  <!-- green A badge, bottom-left -->
+  <g>
+    <circle cx="17" cy="73" r="14" fill="url(#badge)" stroke="#fff" stroke-width="3"/>
+    <text x="17" y="80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#fff">A</text>
+  </g>
+</svg>

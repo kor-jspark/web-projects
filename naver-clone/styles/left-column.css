@@ -1,0 +1,216 @@
+/* 좌측 메인 컬럼 (830px) — 모든 클래스는 lc- 접두사 */
+#slot-left-ad, #slot-newsstand, #slot-shopping-rec { width: 830px; }
+
+.lc-card {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #e3e5e8;
+  border-radius: 8px;
+  overflow: hidden;
+  color: #101010;
+  font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "맑은 고딕", helvetica, "Apple SD Gothic Neo", sans-serif;
+  letter-spacing: -0.3px;
+  line-height: 1.3;
+}
+.lc-card *, .lc-card *::before, .lc-card *::after { box-sizing: border-box; }
+.lc-card button { margin: 0; padding: 0; border: 0; background: none; font: inherit; letter-spacing: inherit; color: inherit; cursor: pointer; }
+.lc-card a { color: inherit; text-decoration: none; }
+.lc-card i, .lc-card em { font-style: normal; }
+
+/* ── 1. 배너 ── */
+.lc-ad { display: flex; align-items: center; height: 132px; }
+.lc-ad__art { position: relative; flex: 0 0 195px; align-self: stretch; overflow: hidden; background: #3a121a; }
+.lc-ad__art img, .lc-ad__fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.lc-ad__emblem { width: 72px; height: 72px; margin-left: 20px; flex: none; }
+.lc-ad__emblem svg { display: block; width: 100%; height: 100%; }
+.lc-ad__text { display: flex; flex-direction: column; gap: 3px; margin-left: 17px; }
+.lc-ad__text strong { font-size: 17px; font-weight: 700; }
+.lc-ad__text span { font-size: 15px; color: #404040; }
+.lc-ad .lc-ad__btn {
+  display: flex; align-items: center; justify-content: center; gap: 4px;
+  width: 111px; height: 50px; margin: 0 20px 0 auto; border-radius: 25px;
+  background: #7a4f4b; color: #fff; font-size: 14px; font-weight: 700;
+  transition: background .15s;
+}
+.lc-ad .lc-ad__btn:hover { background: #63403c; }
+.lc-adbadge {
+  position: absolute; top: 7px; right: 6px; width: 23px; height: 15px;
+  border: 1px solid #e3e5e8; border-radius: 8px; background: #fff;
+  color: #8a8f94; font-size: 9px; line-height: 13px; text-align: center; letter-spacing: 0;
+}
+
+/* ── 공통 탭 ── */
+.lc-card .lc-tab { font-size: 16.5px; letter-spacing: -0.6px; color: #707070; white-space: nowrap; }
+.lc-card .lc-tab:hover { text-decoration: underline; }
+.lc-card .lc-tab.is-active, .lc-card .lc-tab--main { color: #101010; }
+.lc-card .lc-tab.is-active { font-weight: 700; }
+.lc-card .lc-tab--main:not(.is-active) { color: #707070; }
+.lc-slash { margin: 0 10px; color: #c4c7cb; font-size: 15px; }
+.lc-dot { width: 3px; height: 3px; margin: 0 7px; border-radius: 50%; background: #c4c7cb; }
+
+/* ── 2. 뉴스스탠드 ── */
+.lc-news { height: 428px; display: flex; flex-direction: column; }
+.lc-news__tabs { display: flex; align-items: center; height: 58px; padding: 2px 20px 0; flex: none; }
+.lc-news__sub {
+  display: flex; align-items: center; flex: none;
+  height: 50px; margin: 0 20px; padding: 0 19px;
+  background: #f7f9fa; border-radius: 4px; font-size: 14px;
+}
+.lc-sub__all { display: flex; align-items: center; gap: 5px; white-space: nowrap; }
+.lc-caret { border: 4px solid transparent; border-top: 5px solid #303038; border-bottom: 0; }
+.lc-vbar { width: 1px; height: 12px; margin: 0 12px; background: #d8dbdf; flex: none; }
+.lc-sub__src { white-space: nowrap; }
+.lc-sub__mid { margin: 0 6px; color: #b5b8bc; }
+.lc-ticker { flex: 1; min-width: 0; height: 22px; margin-right: 16px; overflow: hidden; }
+.lc-ticker ul { margin: 0; padding: 0; list-style: none; }
+.lc-ticker li { height: 22px; line-height: 22px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; }
+.lc-ticker li:hover { text-decoration: underline; }
+.lc-ticker ul.is-moving { animation: lc-roll .55s ease forwards; }
+@keyframes lc-roll { from { transform: translateY(0); } to { transform: translateY(-22px); } }
+.lc-sub__stand { white-space: nowrap; }
+.lc-sub__home { font-weight: 700; white-space: nowrap; }
+
+.lc-news__body { flex: none; height: 225px; margin: 18px 20px 0; }
+.lc-grid {
+  display: grid; grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(4, 56px);
+  height: 225px; border-top: 1px solid #ebebeb; border-left: 1px solid #ebebeb;
+}
+.lc-cell {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  min-width: 0; border-right: 1px solid #ebebeb; border-bottom: 1px solid #ebebeb; overflow: hidden;
+}
+.lc-cell--empty span { position: absolute; left: 0; white-space: nowrap; font-size: 12px; color: #909090; padding-left: 8px; }
+.lc-cell--empty:has(span) { overflow: visible; }
+.lc-cell__over {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 5px;
+  background: rgba(240, 245, 255, .97); box-shadow: inset 0 0 0 1px #4a7dff;
+  opacity: 0; pointer-events: none; transition: opacity .12s;
+}
+.lc-cell:hover .lc-cell__over, .lc-cell:focus-within .lc-cell__over { opacity: 1; pointer-events: auto; }
+.lc-card .lc-sub-btn, .lc-card .lc-read-btn {
+  height: 27px; padding: 0 8px; border: 1px solid #d5d9e0; border-radius: 14px;
+  background: #fff; font-size: 11.5px; font-weight: 700; white-space: nowrap;
+}
+.lc-card .lc-sub-btn { color: #2f62e0; }
+.lc-card .lc-sub-btn.is-on { background: #2f62e0; border-color: #2f62e0; color: #fff; }
+
+.lc-list { height: 225px; overflow-y: auto; border: 1px solid #ebebeb; }
+.lc-list__row { display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 12px; border-bottom: 1px solid #ebebeb; }
+.lc-list__row .lc-logo { flex: 0 0 132px; justify-content: flex-start; }
+.lc-list__row a { flex: 1; min-width: 0; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lc-list__row a:hover { text-decoration: underline; }
+.lc-empty { margin: 0; padding-top: 90px; text-align: center; font-size: 14px; color: #909090; }
+
+.lc-news__foot {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  flex: 1; margin-top: 18px; border-top: 1px solid #ebebeb;
+}
+.lc-card .lc-round {
+  display: flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border: 1px solid #dadde1; border-radius: 50%; background: #fff; color: #606060;
+}
+.lc-card .lc-round:hover:not(:disabled) { background: #f5f7f8; }
+.lc-card .lc-round:disabled { color: #c4c7cb; cursor: default; }
+.lc-more { width: 156px; text-align: center; font-size: 14px; color: #404040; }
+.lc-more b { color: #2f62e0; }
+.lc-more strong { color: #404040; }
+.lc-more em { color: #a0a4a8; }
+.lc-views { position: absolute; right: 18px; display: flex; gap: 16px; }
+.lc-card .lc-views button { display: flex; width: 22px; height: 22px; align-items: center; justify-content: center; color: #b7bbc0; }
+.lc-card .lc-views button.is-active { color: #2f62e0; }
+
+/* ── 언론사 로고 ── */
+.lc-logo { display: inline-flex; align-items: center; justify-content: center; gap: 2px; white-space: nowrap; font-size: 14px; font-weight: 800; color: #111; line-height: 1.05; }
+.lc-logo small { display: block; font-size: 5.5px; font-weight: 700; letter-spacing: -0.2px; text-align: center; color: #555; }
+.lc-logo--newstapa { font-family: Gungsuh, "궁서", serif; font-size: 16px; font-weight: 900; letter-spacing: -3px; transform: skewX(-9deg) scaleY(.92); -webkit-text-stroke: .7px #111; }
+.lc-logo--sisain { gap: 0; color: #d5141c; font-size: 14px; font-weight: 900; }
+.lc-logo--sisain i { color: #d5141c; margin-left: 1px; }
+.lc-logo--sisain b { color: #14204a; font-family: Arial, sans-serif; font-size: 16px; }
+.lc-logo--osen { color: #e8432e; font-family: "Arial Black", Arial, sans-serif; font-size: 14px; font-style: italic; transform: scaleX(1.18); -webkit-text-stroke: .4px #e8432e; }
+.lc-logo--kbs { color: #0a1f8f; font-family: Arial, sans-serif; font-size: 13.5px; font-weight: 900; letter-spacing: -0.2px; }
+.lc-logo--ytn { font-family: Arial, sans-serif; font-size: 14px; font-weight: 900; letter-spacing: 0; }
+.lc-logo--ytn i { width: 10px; height: 10px; border-radius: 50%; }
+.lc-logo--ytn .d1 { background: #1a8fe3; }
+.lc-logo--ytn .d2 { background: #0b1d5c; margin: 0 3px 0 -2px; }
+.lc-logo--ohmy { color: #d8232a; font-family: "Times New Roman", serif; font-style: italic; font-size: 16px; font-weight: 500; letter-spacing: -0.6px; }
+.lc-logo--chosun, .lc-logo--jeonnam, .lc-logo--gwangju { font-family: Batang, "바탕", "Nanum Myeongjo", serif; font-weight: 900; -webkit-text-stroke: .5px #111; }
+.lc-logo--chosun { font-size: 15.5px; letter-spacing: 0; transform: scaleY(.9); }
+.lc-logo--herald { font-family: "Times New Roman", serif; font-size: 11.5px; font-weight: 700; letter-spacing: -0.6px; }
+.lc-logo--herald i { display: inline-block; width: 9px; height: 11px; background: #3b8fc4; color: #fff; font-size: 9px; line-height: 11px; text-align: center; }
+.lc-logo--spochosun { color: #0b3b8c; font-size: 13.5px; font-style: italic; font-weight: 900; letter-spacing: -1.3px; transform: skewX(-6deg) scaleX(1.08); -webkit-text-stroke: .4px #0b3b8c; }
+.lc-logo--kmib { font-size: 13px; letter-spacing: -0.9px; }
+.lc-logo--kmib i { width: 11px; height: 11px; border: 2px solid #e8962e; border-radius: 50%; box-shadow: inset 0 0 0 1.5px #fff, inset 0 0 0 4px #e8962e; }
+.lc-logo--newsis { color: #3a4252; font-size: 14px; letter-spacing: -0.8px; }
+.lc-logo--newsis i { width: 10px; height: 11px; background: #17a9c4; border-radius: 1px 5px 1px 1px; }
+.lc-logo--munhwa { color: #b5232c; font-family: Batang, "바탕", serif; font-size: 14px; font-weight: 900; -webkit-text-stroke: .4px #b5232c; }
+.lc-logo--mydaily { font-family: Arial, sans-serif; font-size: 13.5px; font-weight: 900; gap: 3px; }
+.lc-logo--mydaily i { width: 13px; height: 13px; border: 3.5px solid #e8432e; border-right-color: #f5a623; border-radius: 50%; }
+.lc-logo--inews { gap: 0; color: #1273c4; font-size: 13px; font-style: italic; letter-spacing: -0.8px; }
+.lc-logo--inews b { font-family: Arial, sans-serif; letter-spacing: -0.3px; }
+.lc-logo--hankook { color: #0d4a3a; font-family: "Malgun Gothic", sans-serif; font-size: 13.5px; font-weight: 900; letter-spacing: -0.8px; }
+.lc-logo--gwangju { font-size: 12.5px; letter-spacing: -0.3px; transform: skewX(-7deg); gap: 3px; }
+.lc-logo--gwangju i { width: 12px; height: 12px; border: 3px double #1f8a4c; border-radius: 50%; }
+.lc-logo--mudeung { font-size: 13px; letter-spacing: -0.8px; }
+.lc-logo--mudeung i { width: 17px; height: 13px; border-radius: 50%; background: repeating-linear-gradient(#c92a32 0 2px, #e8777c 2px 3px); }
+.lc-logo--jeonnam { gap: 0; font-size: 14px; letter-spacing: -0.5px; }
+.lc-logo--stoo { font-size: 13px; font-weight: 900; letter-spacing: -0.7px; }
+.lc-logo--arirang { color: #e0245e; font-family: "Trebuchet MS", Arial, sans-serif; font-size: 15px; font-style: italic; font-weight: 700; }
+.lc-logo--kidd { font-size: 12.5px; gap: 2px; letter-spacing: -0.7px; }
+.lc-logo--kidd i { width: 17px; height: 12px; border: 2px solid transparent; border-top-color: #1b5fae; border-right-color: #2a9d5c; border-radius: 50%; transform: rotate(18deg); }
+.lc-logo--itchosun { font-family: Arial, sans-serif; font-size: 12.5px; color: #333; gap: 3px; letter-spacing: 0; }
+.lc-logo--itchosun i { width: 15px; height: 14px; background: #c8102e; color: #fff; font-size: 10px; line-height: 14px; text-align: center; letter-spacing: -0.5px; }
+.lc-logo--reader { font-family: Batang, "바탕", serif; font-size: 12.5px; font-weight: 900; }
+.lc-logo--reader em { display: block; font-size: 5px; text-align: right; color: #b0561f; }
+.lc-logo--econo { gap: 0; font-family: "Times New Roman", serif; font-size: 13px; font-weight: 700; letter-spacing: 0; }
+.lc-logo--econo small { display: inline; font-size: 10px; letter-spacing: 0; color: inherit; }
+.lc-logo--gen0 { color: #0b3b8c; }
+.lc-logo--gen1 { color: #b5232c; font-family: Batang, "바탕", serif; }
+.lc-logo--gen2 { color: #111; font-family: Batang, "바탕", serif; }
+.lc-logo--gen3 { color: #0d6b4a; }
+.lc-logo--gen4 { color: #1273c4; font-style: italic; }
+.lc-logo--gen5 { color: #222; font-weight: 900; letter-spacing: -1px; }
+.lc-logo--gen6 { color: #d9601a; }
+.lc-logo--gen7 { color: #3a4252; }
+
+/* ── 3. MY추천 ── */
+.lc-shop { padding-bottom: 20px; }
+.lc-shop__head { display: flex; align-items: center; height: 53px; padding: 2px 20px 0; }
+.lc-shop__tabs { display: flex; align-items: center; margin-right: auto; }
+.lc-nstore { display: inline-block; padding: 1px 7px; border-radius: 10px; background: #f1f3f5; color: #606060; font-size: 12px; font-weight: 700; vertical-align: 1px; }
+.lc-nstore b { display: inline-block; margin-right: 2px; padding: 0 2px; border-radius: 2px; background: #6b7075; color: #fff; font-size: 9px; line-height: 12px; }
+.lc-pageno { margin-right: 9px; font-size: 13px; color: #909090; }
+.lc-pageno b { color: #101010; }
+.lc-pager { display: flex; border: 1px solid #e3e5e8; border-radius: 4px; }
+.lc-card .lc-pager button { display: flex; align-items: center; justify-content: center; width: 29px; height: 28px; color: #505050; }
+.lc-card .lc-pager button + button { border-left: 1px solid #e3e5e8; }
+.lc-card .lc-pager button:hover { background: #f5f7f8; }
+.lc-shop__grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px 16px; padding: 0 20px; }
+.lc-prod { display: flex; flex-direction: column; min-width: 0; }
+.lc-prod__thumb { position: relative; display: block; aspect-ratio: 1; overflow: hidden; border-radius: 4px; background: #f1f3f6; }
+.lc-prod__thumb--1 { background: #dccfc8; }
+.lc-prod__thumb--2 { background: #e8eaed; }
+.lc-prod__thumb--3 { background: #8a8560; }
+.lc-prod__thumb--4 { background: #f2f3ee; }
+.lc-prod__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .2s; }
+.lc-prod:hover img { transform: scale(1.05); }
+.lc-prod__live, .lc-prod__plus { position: absolute; top: 6px; left: 6px; padding: 2px 6px; border-radius: 3px; background: #f0324b; color: #fff; font-size: 10px; font-weight: 700; }
+.lc-prod__plus { background: #6a3fd9; }
+.lc-prod__name { margin-top: 8px; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lc-prod__price { margin-top: 3px; font-size: 14px; }
+.lc-prod__price em { margin-right: 4px; color: #f0324b; font-weight: 700; }
+.lc-prod__ship { align-self: flex-start; margin-top: 4px; padding: 1px 5px; border-radius: 3px; background: #f1f3f5; color: #707070; font-size: 11px; }
+
+.lc-toast {
+  position: fixed; left: 50%; bottom: 32px; z-index: 1000; transform: translateX(-50%);
+  padding: 10px 18px; border-radius: 20px; background: rgba(20, 22, 26, .9); color: #fff;
+  font-size: 13px; opacity: 0; pointer-events: none; transition: opacity .2s;
+}
+.lc-toast.is-show { opacity: 1; }
+
+/* 통합 렌더링 보정: 원본 좌표(x=148, y=219)와 카드 간격에 맞춤 */
+#main-left { gap: 14px; margin: -2px 0 0 -1px; }
+.lc-news__tabs .lc-tab { font-size: 17px; letter-spacing: -0.7px; }
+.lc-news__tabs .lc-slash { margin: 0 10px; }
+.lc-news__sub { position: relative; top: 1px; }

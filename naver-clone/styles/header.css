@@ -1,0 +1,424 @@
+.naver-header {
+  width: var(--container-width);
+  height: 220px;
+  margin: 0 auto;
+  padding-top: 56px;
+  position: relative;
+  z-index: 5;
+}
+
+.nh-symbols {
+  position: absolute;
+  pointer-events: none;
+}
+
+.nh-tools {
+  position: absolute;
+  inset: 12px -5px auto;
+  display: flex;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.nh-tool {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #191919;
+  pointer-events: auto;
+}
+
+.nh-tool:nth-child(3) {
+  margin-left: auto;
+}
+
+.nh-tool:hover, .nh-tool[aria-expanded="true"] {
+  background: var(--bg-subtle);
+}
+
+.nh-tool svg {
+  width: 32px;
+  height: 32px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.45;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* 통합 검색 */
+.nh-search {
+  position: relative;
+  width: 708px;
+  margin: 0 auto;
+}
+
+#nh-form {
+  display: flex;
+  align-items: center;
+  height: 60px;
+  padding-right: 10px;
+  border: 1.5px solid var(--naver-green);
+  border-radius: 33px;
+  background: #fff;
+}
+
+#nh-form:focus-within, #nh-form:hover {
+  box-shadow: 0 2px 8px rgba(46, 102, 86, 0.08);
+}
+
+.nh-home {
+  display: flex;
+  padding: 16px 16px 16px 27px;
+  color: var(--naver-green);
+  border-radius: 32px 0 0 32px;
+}
+
+#nh-query {
+  flex: 1;
+  min-width: 0;
+  height: 28px;
+  border: none;
+  outline: none;
+  appearance: none;
+  background: none;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 28px;
+  caret-color: #101010;
+}
+
+#nh-query::placeholder {
+  color: #e6e6e6;
+  font-size: 21px;
+  font-weight: 500;
+  opacity: 1;
+}
+
+#nh-query::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+.nh-keyboard-toggle {
+  width: 48px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: #a5a5a5;
+  margin-right: 8px;
+}
+
+.nh-keyboard-toggle:hover, .nh-keyboard-toggle[aria-expanded="true"] {
+  color: #757575;
+}
+
+.nh-ai {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 70px;
+  height: 40px;
+  padding-right: 3px;
+  border-radius: 22px;
+  background: linear-gradient(115deg, #e4f9f3, #eef4ff);
+  color: #373e46;
+  font: 700 19px/1 Arial, sans-serif;
+  letter-spacing: 0;
+}
+
+.nh-ai:hover, .nh-ai[aria-expanded="true"] {
+  background: linear-gradient(115deg, #d5f7ed, #ddeaff);
+}
+
+/* 바로가기 */
+.nh-shortcuts {
+  display: grid;
+  grid-template-columns: repeat(11, 53.5px) 101.5px;
+  width: max-content;
+  margin: 8px 0 0 307px;
+}
+
+.nh-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px;
+  line-height: 20px;
+  letter-spacing: -0.55px;
+  white-space: nowrap;
+  border-radius: 12px;
+}
+
+.nh-service:hover {
+  text-decoration: underline;
+}
+
+.nh-tile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+}
+
+.nh-tile::before {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.105), 0 0 0 1px rgba(0, 0, 0, 0.025);
+  background: linear-gradient(#fff, #fefefe);
+  border-radius: 14px;
+}
+
+.nh-tile svg {
+  position: relative;
+  width: 32px;
+  height: 32px;
+}
+
+.nh-service:hover .nh-tile::before, .nh-service[aria-expanded="true"] .nh-tile::before {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.17), 0 0 0 1px rgba(0, 0, 0, 0.04);
+}
+
+.nh-service:last-child {
+  position: relative;
+}
+
+.nh-service:last-child::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  top: 12px;
+  left: 10px;
+  border-left: 1px solid var(--border-light);
+}
+
+.nh-academy::before {
+  background: #00a85d;
+}
+
+.nh-ad-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 16px;
+  background: #fff;
+  border: 1px solid #e3e4e6;
+  border-radius: 10px;
+  font: 600 10px/1 Arial, sans-serif;
+  letter-spacing: -0.3px;
+  color: #616161;
+}
+
+.nh-academy .nh-ad-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+}
+
+/* 헤더 광고 */
+.nh-banner {
+  position: absolute;
+  right: -5px;
+  top: 92px;
+  display: flex;
+  align-items: center;
+  text-align: right;
+}
+
+.nh-ad-copy {
+  margin-top: 30px;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 700;
+  letter-spacing: -1.2px;
+  color: #202020;
+}
+
+.nh-ad-copy > span {
+  display: flex;
+  justify-content: flex-end;
+  gap: 3px;
+  align-items: center;
+  letter-spacing: -1.5px;
+  color: #bd111d;
+}
+
+.nh-banner:hover .nh-ad-copy > span {
+  text-decoration: underline;
+}
+
+.nh-banner img {
+  object-fit: contain;
+}
+
+/* 검색 보조 기능 및 전체 서비스 메뉴 */
+.nh-panel {
+  position: absolute;
+  z-index: 2;
+  top: calc(100% + 5px);
+  left: 0;
+  right: 0;
+  padding: 19px 22px;
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(23, 35, 49, 0.12);
+}
+
+#nh-suggestions {
+  padding: 10px 0;
+  overflow: hidden;
+}
+
+#nh-suggestions li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+  padding: 9px 28px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#nh-suggestions li::before {
+  content: "";
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 1.7px solid #8691a1;
+  flex: none;
+}
+
+#nh-suggestions li::after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 1.7px;
+  top: calc(50% + 6px);
+  left: 38px;
+  background: #8691a1;
+  transform: rotate(45deg);
+}
+
+#nh-suggestions li span {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+#nh-suggestions li:hover, #nh-suggestions [aria-selected="true"],
+.nh-directory button:hover, #nh-ai-panel button:hover {
+  background: var(--bg-subtle);
+}
+
+#nh-suggestions strong, #nh-ai-panel strong {
+  color: #009951;
+}
+
+#nh-menu {
+  width: 420px;
+  top: 194px;
+  right: 254px;
+  left: auto;
+  border-radius: 14px;
+}
+
+#nh-menu.nh-top-menu {
+  top: 58px;
+  left: 0;
+  right: auto;
+}
+
+.nh-close {
+  position: absolute;
+  top: 9px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  color: var(--text-muted);
+  font: 22px/1 Arial, sans-serif;
+}
+
+.nh-directory {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.nh-directory button, #nh-ai-panel button {
+  border-radius: 8px;
+  padding: 9px;
+  border: 1px solid var(--border-light);
+}
+
+#nh-ai-panel p {
+  margin: 6px 0 14px;
+  color: var(--text-muted);
+}
+
+#nh-ai-panel button {
+  font-size: 13px;
+}
+
+#nh-keyboard {
+  display: grid;
+  gap: 6px;
+}
+
+.nh-key-row {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.nh-key-row button {
+  min-width: 50px;
+  min-height: 36px;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  color: var(--text-secondary);
+}
+
+.nh-key-row button[data-key="space"] {
+  width: 250px;
+}
+
+.nh-key-row button:hover {
+  background: #e5ecef;
+}
+
+.nh-key-row button[data-key="search"], .nh-key-row button[aria-pressed="true"] {
+  color: white;
+  border-color: #00af55;
+  background: #00af55;
+}
+
+#nh-toast {
+  position: fixed;
+  bottom: 34px;
+  left: 50%;
+  z-index: 10;
+  transform: translateX(-50%);
+  max-width: min(90vw, 560px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 13px 23px;
+  border-radius: 24px;
+  color: white;
+  background: rgba(20, 27, 35, 0.94);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  pointer-events: none;
+}
+
+#nh-toast:empty {
+  display: none;
+}

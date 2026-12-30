@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="무선 블루투스 이어폰 케이스">
+  <defs>
+    <linearGradient id="studio6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7fbf8"/><stop offset="1" stop-color="#e2eee6"/>
+    </linearGradient>
+    <linearGradient id="case6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d7e3dc"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="url(#studio6)"/>
+  <path d="M0 124h160v36H0z" fill="#d5e4da"/>
+  <ellipse cx="80" cy="130" rx="56" ry="8" fill="#87a491" opacity=".25"/>
+
+  <!-- open lid -->
+  <g>
+    <path d="M38 78c0-24 18-40 42-40s42 16 42 40z" fill="url(#case6)" stroke="#a9bcb1" stroke-width="1.4"/>
+    <path d="M48 74c2-17 14-28 32-28s30 11 32 28z" fill="#eef5f0"/>
+    <circle cx="64" cy="60" r="9" fill="#cfe0d6"/><circle cx="96" cy="60" r="9" fill="#cfe0d6"/>
+  </g>
+  <!-- earbuds -->
+  <g>
+    <g>
+      <circle cx="62" cy="66" r="11" fill="#ffffff" stroke="#a9bcb1"/>
+      <circle cx="62" cy="66" r="5" fill="#dff0e4"/>
+      <path d="M68 72c5 9 4 18-3 25" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <path d="M68 72c5 9 4 18-3 25" stroke="#9db8a8" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    </g>
+    <g>
+      <circle cx="98" cy="66" r="11" fill="#ffffff" stroke="#a9bcb1"/>
+      <circle cx="98" cy="66" r="5" fill="#23b07d"/>
+      <path d="M92 72c-5 9-4 18 3 25" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <path d="M92 72c-5 9-4 18 3 25" stroke="#9db8a8" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- case body -->
+  <g>
+    <path d="M36 78h88v34c0 12-9 20-21 20H57c-12 0-21-8-21-20z" fill="url(#case6)" stroke="#a9bcb1" stroke-width="1.4"/>
+    <path d="M36 84h88" stroke="#b7cbc0" stroke-width="1.6"/>
+    <circle cx="80" cy="106" r="5" fill="#23b07d"/><circle cx="80" cy="106" r="2" fill="#c9f2e4"/>
+    <path d="M46 90v28" stroke="#fff" stroke-width="4" opacity=".85" stroke-linecap="round"/>
+    <text x="80" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="6.5" font-weight="700" fill="#7d9688" letter-spacing="2">WIRELESS</text>
+  </g>
+  <!-- sound waves -->
+  <g fill="none" stroke="#23b07d" stroke-linecap="round" opacity=".85">
+    <path d="M22 58c-6 8-6 18 0 26M138 58c6 8 6 18 0 26" stroke-width="3"/>
+    <path d="M12 52c-9 12-9 26 0 38M148 52c9 12 9 26 0 38" stroke-width="3" opacity=".55"/>
+  </g>
+  <g fill="#23b07d"><circle cx="34" cy="36" r="2"/><circle cx="128" cy="34" r="2"/><circle cx="80" cy="24" r="1.8"/></g>
+</svg>

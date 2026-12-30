@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="투명 화이트 미스트 스프레이 보틀 2종">
+  <defs>
+    <linearGradient id="studio2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfcfd"/><stop offset="1" stop-color="#e6edf2"/>
+    </linearGradient>
+    <linearGradient id="bottle2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#e8f3f8"/><stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="url(#studio2)"/>
+  <path d="M0 124h160v36H0z" fill="#dbe4ea"/>
+  <ellipse cx="80" cy="130" rx="56" ry="8" fill="#94a6b2" opacity=".26"/>
+
+  <!-- tall bottle -->
+  <g>
+    <rect x="46" y="62" width="40" height="66" rx="13" fill="url(#bottle2)" stroke="#b9d2dc" stroke-width="1.4"/>
+    <path d="M54 43h24v21H54z" fill="#dfeef4"/>
+    <path d="M50 34h32l4 10H48z" fill="#ffffff" stroke="#c4d8e0"/>
+    <rect x="80" y="36" width="14" height="5" rx="2.5" fill="#9fc7d6"/>
+    <rect x="53" y="80" width="26" height="32" rx="4" fill="#eaf7fb"/>
+    <text x="66" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#5d8b9b">MIST</text>
+    <path d="M58 100h16" stroke="#8fc2d2" stroke-width="2" stroke-linecap="round"/>
+    <path d="M53 68v52" stroke="#fff" stroke-width="4" opacity=".8" stroke-linecap="round"/>
+    <g fill="#bfe3ef"><circle cx="98" cy="34" r="2"/><circle cx="106" cy="38" r="1.6"/><circle cx="101" cy="44" r="1.4"/></g>
+  </g>
+  <!-- second bottle -->
+  <g>
+    <rect x="96" y="74" width="34" height="54" rx="11" fill="url(#bottle2)" stroke="#b9d2dc" stroke-width="1.4"/>
+    <path d="M103 58h20v18h-20z" fill="#ffffff" stroke="#c4d8e0"/>
+    <path d="M101 50h24l3 8h-30z" fill="#dff2f8"/>
+    <rect x="121" y="52" width="11" height="4" rx="2" fill="#9fc7d6"/>
+    <rect x="102" y="90" width="22" height="26" rx="4" fill="#fff4f6"/>
+    <text x="113" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="6.5" font-weight="700" fill="#b06a7c">SPRAY</text>
+    <path d="M102 80v40" stroke="#fff" stroke-width="3.5" opacity=".8" stroke-linecap="round"/>
+    <g fill="#c9e8f2"><circle cx="136" cy="50" r="1.8"/><circle cx="143" cy="56" r="1.4"/><circle cx="137" cy="62" r="1.2"/></g>
+  </g>
+  <g opacity=".5" fill="#8fb9c7"><circle cx="30" cy="52" r="2"/><circle cx="134" cy="96" r="2"/><circle cx="24" cy="102" r="1.5"/></g>
+</svg>

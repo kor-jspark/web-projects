@@ -1,0 +1,95 @@
+	<section class="visual" aria-label="메인 비주얼">
+		<div class="swiper1 swiper-container">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide">
+					<img class="visual_img" src="{{root}}assets/img/visual01.webp" srcset="{{root}}assets/img/visual01-1000.webp 1000w, {{root}}assets/img/visual01.webp 2000w" sizes="(max-width:840px) 1000px, 100vw" width="2000" height="750" alt="" fetchpriority="high">
+					<div class="txt">
+						<div class="slogun">
+							<p class="rale" lang="en">new dream</p>
+							<strong class="rale-exbold" lang="en">we build</strong>
+						</div>
+						<p class="desc">최고의 제품과 최고의 서비스로 <br>고객만족을 실현합니다.</p>
+					</div>
+				</div>
+				<div class="swiper-slide">
+					<img class="visual_img" src="{{root}}assets/img/visual02.webp" srcset="{{root}}assets/img/visual02-1000.webp 1000w, {{root}}assets/img/visual02.webp 2000w" sizes="(max-width:840px) 1000px, 100vw" width="2000" height="750" alt="">
+					<div class="txt">
+						<div class="slogun">
+							<p class="rale" lang="en">natural space</p>
+							<strong class="rale-exbold" lang="en">we finish</strong>
+						</div>
+						<p class="desc">벽면부터 바닥, 도어까지 <br>공간에 어울리는 자재를 제안합니다.</p>
+					</div>
+				</div>
+			</div>
+			<button type="button" class="pbt1 swiper-button-prev"></button>
+			<button type="button" class="nbt1 swiper-button-next"></button>
+			<div class="visual_ctrl">
+				<div class="swiper-pagination"></div>
+				<button type="button" class="visual_pause" hidden><span class="blind">자동 넘김 정지</span></button>
+			</div>
+		</div>
+	</section>
+
+	<section class="section" id="product">
+		<div class="size">
+			<div class="section_title">
+				<h2 lang="en">product</h2>
+				<p>공간의 시작부터 마감까지, 필요한 자재를 한곳에서 만나보세요</p>
+			</div>
+			<div class="round_wrap">
+				<div class="swiper2 swiper-container">
+					<div class="swiper-wrapper">
+						<a href="{{root}}product/wall.html" class="swiper-slide pro01"><span class="overlay"><img src="{{root}}assets/img/round_ico01.png" alt="">벽면</span></a>
+						<a href="{{root}}product/floor.html" class="swiper-slide pro02"><span class="overlay"><img src="{{root}}assets/img/round_ico02.png" alt="">바닥</span></a>
+						<a href="{{root}}product/door.html" class="swiper-slide pro03"><span class="overlay"><img src="{{root}}assets/img/round_ico03.png" alt="">도어</span></a>
+						<a href="{{root}}product/molding.html" class="swiper-slide pro04"><span class="overlay"><img src="{{root}}assets/img/round_ico04.png" alt="">몰딩</span></a>
+						<a href="{{root}}product/sheet.html" class="swiper-slide pro05"><span class="overlay"><img src="{{root}}assets/img/round_ico05.png" alt="">시트</span></a>
+						<a href="{{root}}product/furniture.html" class="swiper-slide pro06"><span class="overlay"><img src="{{root}}assets/img/round_ico06.png" alt="">가구</span></a>
+					</div>
+				</div>
+				<button type="button" class="pbt2 swiper-button-prev"></button>
+				<button type="button" class="nbt2 swiper-button-next"></button>
+			</div>
+		</div>
+	</section>
+
+	<section class="section color" id="case">
+		<div class="size">
+			<div class="section_title">
+				<h2 lang="en">construction case</h2>
+				<p>지속적인 변화와 혁신으로 더 나은 세상을 만들어가겠습니다</p>
+			</div>
+			{{mainCases}}
+			<div class="list_btn_more">
+				<a href="{{root}}case/gallery.html">더보기 <span class="blind">시공사례</span><img src="{{root}}assets/img/plus_w.png" width="15" height="15" alt=""></a>
+			</div>
+		</div>
+	</section>
+
+	<div class="section">
+		<div class="size">
+			<div class="bbs_wrap">
+				<section class="bbs_box not" id="notice">
+					<h2>공지사항</h2>
+					{{mainNotices}}
+					<div class="btn_more"><a href="{{root}}cscenter/notice.html">더보기 <span class="blind">공지사항</span><img src="{{root}}assets/img/plus_r.png" width="15" height="15" alt=""></a></div>
+				</section>
+				<section class="bbs_box cs" id="cscenter">
+					<h2>고객센터</h2>
+					<p class="ico"><img src="{{root}}assets/img/cs_ico.png" width="40" height="41" alt=""></p>
+					<a class="tel" href="tel:{{tel}}">{{tel}}</a>
+					<div class="desc">
+						<p>FAX: {{fax}}</p>
+						<p>E-MAIL: <a href="mailto:{{email}}">{{email}}</a></p>
+					</div>
+				</section>
+				<section class="bbs_box inq" id="inquiry">
+					<h2>견적문의</h2>
+					<p class="ico"><img src="{{root}}assets/img/inq_ico.png" width="46" height="47" alt=""></p>
+					<p class="desc">최고의 품질을 갖춘 제품을 제공하기 위해 <br>성공건축자재는 항상 최선을 다하겠습니다.</p>
+					<a class="btn" href="{{root}}inquiry/index.html">견적문의하기 <img src="{{root}}assets/img/plus_w.png" width="15" height="15" alt=""></a>
+				</section>
+			</div>
+		</div>
+	</div>

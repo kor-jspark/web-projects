@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 130" role="img" aria-label="2026 거상 겨울 업데이트 심연의 숲 일러스트">
+  <defs>
+    <linearGradient id="abyss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16082e"/><stop offset=".48" stop-color="#1b2c63"/><stop offset="1" stop-color="#071022"/>
+    </linearGradient>
+    <radialGradient id="portal" cx=".5" cy=".45" r=".55">
+      <stop offset="0" stop-color="#aefcff"/><stop offset=".35" stop-color="#3978ff" stop-opacity=".8"/><stop offset="1" stop-color="#3978ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="redarmor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9a62"/><stop offset=".42" stop-color="#c62f31"/><stop offset="1" stop-color="#671126"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff3d16"/><stop offset=".55" stop-color="#ff9b2f"/><stop offset="1" stop-color="#ffe08a"/>
+    </linearGradient>
+    <linearGradient id="cape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8e35d7"/><stop offset="1" stop-color="#160b2e"/>
+    </linearGradient>
+    <linearGradient id="mist2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8ee9ff" stop-opacity="0"/><stop offset=".5" stop-color="#8ee9ff" stop-opacity=".34"/><stop offset="1" stop-color="#8ee9ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="180" height="130" fill="url(#abyss)"/>
+  <circle cx="90" cy="56" r="46" fill="url(#portal)"/>
+
+  <!-- abyss forest -->
+  <g fill="#050914">
+    <path d="M0 130V44l14 22 8-34 10 42 6-16v72z"/>
+    <path d="M180 130V38l-13 24-9-35-9 43-7-18v78z"/>
+    <path d="M28 130c3-25 2-46-5-66M154 130c-2-28-1-50 6-70" stroke="#050914" stroke-width="9" fill="none" stroke-linecap="round"/>
+  </g>
+  <g stroke="#294b7d" stroke-width="2" fill="none" opacity=".75">
+    <path d="M23 94c8-7 15-8 23-4"/>
+    <path d="M137 88c9-6 17-6 24-2"/>
+  </g>
+  <g stroke="#63e6ff" stroke-width="1.5" opacity=".8">
+    <path d="M18 118l18-7 13 6 22-9 24 8 25-8 22 6 20-5" fill="none"/>
+  </g>
+  <path d="M0 112h180v18H0z" fill="#0b1028"/>
+  <rect y="96" width="180" height="18" fill="url(#mist2)"/>
+
+  <!-- flame aura behind guardian -->
+  <g fill="url(#flame)">
+    <path d="M63 100c-8-14 1-22 5-34-9 3-14-3-13-11 8 1 12-5 14-12 4 6 9 7 13 4-1 8 4 10 9 8-3 7 1 11 6 13-8 5-8 12-5 19 4 9-2 14-9 15z" opacity=".92"/>
+    <path d="M117 101c8-15-1-23-5-35 9 3 14-3 13-11-8 1-12-5-14-12-4 6-9 7-13 4 1 8-4 10-9 8 3 7-1 11-6 13 8 5 8 12 5 19-4 9 2 14 9 15z" opacity=".92"/>
+  </g>
+
+  <!-- guardian character -->
+  <g>
+    <path d="M66 128c3-27-2-45 8-61l36 1c8 17 7 39 8 60z" fill="url(#cape)"/>
+    <path d="M76 67c-8 14-10 32-8 52l14-3c-3-16-3-32-1-46z" fill="#5b21a3"/>
+    <!-- torso -->
+    <path d="M74 56l32-2c6 14 6 30 2 44l-37 2c-4-16-3-31 3-44z" fill="url(#redarmor)"/>
+    <path d="M74 66h34M73 80h36" stroke="#ffd2a0" stroke-width="2" opacity=".85"/>
+    <path d="M90 54v46" stroke="#3d0b1e" stroke-width="3"/>
+    <circle cx="90" cy="77" r="5" fill="#ffe08a"/><circle cx="90" cy="77" r="2.2" fill="#ff6a2a"/>
+    <!-- pauldrons with horns -->
+    <path d="M70 58c-9-3-18 1-21 9 7 6 16 6 23 1z" fill="url(#redarmor)"/>
+    <path d="M110 56c9-4 18 0 22 8-6 7-15 7-23 2z" fill="url(#redarmor)"/>
+    <path d="M53 56l-7-12 12 5zM127 57l8-12-12 5z" fill="#e8dcc3"/>
+    <!-- helmet head -->
+    <path d="M76 38c0-11 6-19 14-19s14 8 14 19l-4 14H80z" fill="#c62f31"/>
+    <path d="M76 38c0-11 6-19 14-19 3 0 5 1 7 3-8-1-14 3-17 10z" fill="#ff8a5c"/>
+    <path d="M78 24c-8-5-15-4-20 2 7 2 12 6 15 12zM102 24c8-5 15-4 20 2-7 2-12 6-15 12z" fill="#e8dcc3"/>
+    <path d="M82 38h16l-3 11H85z" fill="#170b22"/>
+    <circle cx="86" cy="42" r="2" fill="#63e6ff"/><circle cx="94" cy="42" r="2" fill="#63e6ff"/>
+    <path d="M84 52h12" stroke="#ffd2a0" stroke-width="2" stroke-linecap="round"/>
+    <!-- arms and flaming blade -->
+    <path d="M72 68c-12 8-19 20-20 34" stroke="#7d2430" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <path d="M108 66c11 7 18 18 21 30" stroke="#7d2430" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <path d="M126 92l34 24" stroke="#2c1608" stroke-width="5" stroke-linecap="round"/>
+    <path d="M130 84l39 28-7 6-37-27z" fill="#ffe0a3"/>
+    <path d="M133 83l36 26" stroke="#ff7a2a" stroke-width="2.5"/>
+    <path d="M120 88l10 8" stroke="#ff9b2f" stroke-width="4" stroke-linecap="round"/>
+    <g fill="url(#flame)">
+      <path d="M158 105c5-8 4-15-2-22 9 5 12 14 7 23z"/>
+      <path d="M143 116c7-3 12-9 13-17 5 8 2 16-6 20z"/>
+    </g>
+  </g>
+
+  <!-- snow / spirit particles -->
+  <g fill="#dff8ff">
+    <circle cx="36" cy="34" r="1.6"/><circle cx="58" cy="20" r="1.2"/><circle cx="128" cy="28" r="1.5"/>
+    <circle cx="150" cy="54" r="1.2"/><circle cx="24" cy="76" r="1.3"/><circle cx="160" cy="96" r="1.5"/>
+    <circle cx="90" cy="14" r="1.2"/><circle cx="112" cy="44" r="1.1"/>
+  </g>
+  <g fill="#ffd166">
+    <path d="M44 52l1.5 3.5L49 57l-3.5 1.5L44 62l-1.5-3.5L39 57l3.5-1.5z"/>
+    <path d="M138 42l1.2 3 3 .8-2.8 1.2-1.2 3-1.2-3-2.8-1.2 3-.8z"/>
+  </g>
+  <rect x="1" y="1" width="178" height="128" fill="none" stroke="#8ee9ff" stroke-opacity=".2"/>
+</svg>

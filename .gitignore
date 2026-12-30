@@ -1,0 +1,7 @@
+Thumbs.db
+.DS_Store
+.tmp/
+.claude/
+_specs/
+_receipts/
+node_modules/

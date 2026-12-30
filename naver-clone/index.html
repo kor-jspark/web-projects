@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NAVER</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2303c75a' d='M0 0h8l8.4 12.2V0H24v24h-8L7.6 11.8V24H0z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/left-column.css">
+  <link rel="stylesheet" href="styles/right-column.css">
+</head>
+<body>
+  <div id="wrap" class="naver-wrap">
+    <header id="naver-header" class="naver-header">
+      <svg class="nh-symbols" width="0" height="0" aria-hidden="true">
+        <defs>
+          <symbol id="nh-n" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M0 0h7.8l8.4 12.1V0H24v24h-7.8L7.8 11.9V24H0z"/>
+          </symbol>
+          <symbol id="nh-academy" viewBox="0 0 32 32">
+            <path d="M6 24 16 7l10 17H6ZM4 16.5h24" fill="none" stroke="white" stroke-width="2.7"/>
+          </symbol>
+        </defs>
+      </svg>
+
+      <div class="nh-tools">
+        <button type="button" class="nh-tool" aria-label="바로가기 메뉴" aria-expanded="false" aria-controls="nh-menu">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 6.5h24M4 16h24M4 25.5h24"/></svg>
+        </button>
+        <button type="button" class="nh-tool" aria-label="네이버페이" data-preview="네이버페이">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15.1"/>
+            <path stroke-width="1.65" d="M5.1 12.5v9M5.1 15.5a3 3 0 1 0 6 0 3 3 0 1 0-6 0Zm14.3 0a3 3 0 1 0-6 0 3 3 0 1 0 6 0ZM19.4 12.5v6m2.2-6 2.9 6.2m3-6.2-3.6 7.8c-.5 1-1 1.3-2 1.3"/>
+          </svg>
+        </button>
+        <button type="button" class="nh-tool" aria-label="알림" data-preview="알림">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 4a9.8 9.8 0 0 0-9.8 9.8c0 6.3 0 7.2-1 10.1h21.6c-1-2.9-1-3.8-1-10.1A9.8 9.8 0 0 0 16 4ZM12 24a4 4 0 0 0 8 0"/>
+          </svg>
+        </button>
+        <button type="button" class="nh-tool" aria-label="장바구니" data-preview="장바구니">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M4 11h24l-2.7 13a4.2 4.2 0 0 1-4.1 3.4H10.8A4.2 4.2 0 0 1 6.7 24Zm7 3V9a5 5 0 0 1 10 0v5"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="nh-search">
+        <form id="nh-form" role="search" autocomplete="off">
+          <h1>
+            <a class="nh-home" href="./index.html" aria-label="네이버 홈">
+              <svg width="24" height="24" aria-hidden="true"><use href="#nh-n" width="24" height="24"/></svg>
+            </a>
+          </h1>
+          <input id="nh-query" type="search" placeholder="검색어를 입력해 주세요." maxlength="255" autofocus
+                 aria-label="검색어" role="combobox" aria-autocomplete="list" aria-expanded="false"
+                 aria-controls="nh-suggestions" enterkeyhint="search" spellcheck="false">
+          <button class="nh-keyboard-toggle" type="button" aria-label="가상 키보드" aria-controls="nh-keyboard" aria-expanded="false">
+            <svg width="24" height="16" viewBox="0 0 24 16" aria-hidden="true">
+              <rect x=".75" y="1" width="22.5" height="14.5" rx="2.5" fill="currentColor"/>
+              <path stroke="#fff" stroke-width="1.5" stroke-dasharray="1.65 1.55" d="M3 4h18M4.5 6.7h15M3 9.4h18"/>
+              <path stroke="#fff" stroke-width="1.5" d="M6 12.1h12"/>
+            </svg>
+          </button>
+          <button class="nh-ai" type="button" aria-label="AI 검색" aria-expanded="false" aria-controls="nh-ai-panel">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+              <defs>
+                <linearGradient id="nh-aqua" x2=".85" y2="1">
+                  <stop stop-color="#34edbb"/><stop offset="1" stop-color="#4297fa"/>
+                </linearGradient>
+                <linearGradient id="nh-blue" x1="0" y1="1" x2="1" y2="0">
+                  <stop stop-color="#24dbeb"/><stop offset=".55" stop-color="#4c9bff"/><stop offset="1" stop-color="#5688fc"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="10" cy="10" rx="10.8" ry="4.65" transform="rotate(45 10 10)" fill="url(#nh-aqua)"/>
+              <ellipse cx="10" cy="10" rx="10.8" ry="4.65" transform="rotate(-45 10 10)" fill="url(#nh-blue)"/>
+            </svg>
+            AI
+          </button>
+        </form>
+        <ul id="nh-suggestions" class="nh-panel" role="listbox" aria-label="자동완성 검색어" hidden></ul>
+        <div id="nh-keyboard" class="nh-panel" role="group" aria-label="가상 키보드" hidden></div>
+        <div id="nh-ai-panel" class="nh-panel" hidden>
+          <strong>AI 검색</strong>
+          <p>궁금한 내용을 입력하거나 아래 질문을 선택해 보세요.</p>
+          <button type="button">오늘 날씨에 맞는 옷차림은?</button>
+          <button type="button">코스피와 코스닥의 차이는?</button>
+          <button type="button">겨울에 가기 좋은 국내 여행지는?</button>
+        </div>
+      </div>
+
+      <nav class="nh-shortcuts" aria-label="주요 서비스">
+        <button type="button" class="nh-service" data-preview="메일">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="#029246" d="M4 11 14.5 4a2.6 2.6 0 0 1 3 0L28 11v14H4z"/>
+              <rect fill="white" x="7" y="6" width="18" height="17" rx="2"/>
+              <use href="#nh-n" x="12.8" y="9.6" width="6.4" height="6.4" color="#03bc59"/>
+              <path fill="#00cb62" d="m4 11 12 9 12-9v15a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/>
+              <path fill="#06bb5b" d="m16 20 12-9v15a2 2 0 0 1-2 2z"/>
+            </svg>
+          </span>메일
+        </button>
+        <button type="button" class="nh-service" data-preview="카페">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="#93de00" d="M10 11c.7-5 3.6-7 8-7h5c-.4 4-2.9 7-7.2 7z"/>
+              <path fill="none" stroke="#00c75b" stroke-width="2.7" d="M21 14.2h3a3.5 3.5 0 1 1 0 7h-3"/>
+              <path fill="#03ca5a" d="M4.5 13h19v5.7a9.5 9.5 0 0 1-19 0z"/>
+            </svg>
+          </span>카페
+        </button>
+        <button type="button" class="nh-service" data-preview="블로그">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="#06c65c" fill-rule="evenodd" d="M5.5 6h4v6.7a7.5 7.5 0 1 1 0 11.9v1.1h-4zM9.3 18.6a3.85 3.85 0 1 0 7.7 0 3.85 3.85 0 1 0-7.7 0"/>
+              <rect x="25" y="4.5" width="1.65" height="23" rx=".8" fill="#07c361"/>
+            </svg>
+          </span>블로그
+        </button>
+        <a class="nh-service" href="#slot-shopping-rec">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <defs>
+                <linearGradient id="nh-purple" x2=".2" y2="1">
+                  <stop stop-color="#4e0ccf"/><stop offset="1" stop-color="#7641e7"/>
+                </linearGradient>
+              </defs>
+              <rect x="4" y="4" width="24" height="24" rx="4" fill="url(#nh-purple)"/>
+              <path d="M12 8a4 4 0 0 0 8 0" fill="none" stroke="white" stroke-width="1.4" stroke-linecap="round"/>
+              <rect x="6" y="16" width="10" height="10" rx="2" fill="#03c75a"/>
+              <use href="#nh-n" x="8.3" y="18.3" width="5.4" height="5.4" color="white"/>
+              <rect x="16" y="16" width="10" height="10" rx="2" fill="#9a68ff"/>
+              <path d="M21 18v6m-3-3h6" stroke="white" stroke-width="1.5"/>
+            </svg>
+          </span>쇼핑
+        </a>
+        <a class="nh-service" href="#slot-newsstand">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="#2752d6" d="M6 5.5h20v7H6z"/>
+              <rect x="4" y="8.2" width="24" height="19.2" rx="2" fill="#5b8efa"/>
+              <path stroke="white" stroke-width="2.1" d="M7 12h18"/>
+              <path fill="#fff" d="M7 16h9v7.5H7z"/>
+              <path fill="#527cfd" d="m7.4 22 3-4 2.1 2.6 1.3-1.5 1.9 2.9z"/>
+              <path stroke="white" stroke-width="1.25" d="M17 16.8h8m-8 3h8m-8 3h5"/>
+            </svg>
+          </span>뉴스
+        </a>
+        <button type="button" class="nh-service" data-preview="증권">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="#03d65e" d="m4.5 20 8.3-6.4 6.4 4.3 8.3-6.3V27h-23z"/>
+              <path stroke="#101010" fill="none" stroke-width="2.7" stroke-linejoin="round" d="m4.5 15.3 8.3-6.4 6.4 4.2 7-5.2"/>
+              <path d="M23 6.5h5L27.3 12z"/>
+            </svg>
+          </span>증권
+        </button>
+        <button type="button" class="nh-service" data-preview="부동산">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="#00da5f" d="M4 16q0-1.1.9-2L14.5 4.8q1.5-1.5 3 0l9.6 9.2q.9.9.9 2v9.5q0 2-2 2H6q-2 0-2-2z"/>
+              <path fill="#082b18" d="M12.5 15h2.8v2.8h-2.8zm4.2 0h2.8v2.8h-2.8zm-4.2 4.3h2.8v2.8h-2.8zm4.2 0h2.8v2.8h-2.8z"/>
+            </svg>
+          </span>부동산
+        </button>
+        <button type="button" class="nh-service" data-preview="지도">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <defs>
+                <linearGradient id="nh-pin" x1=".35" y1=".1" x2=".6" y2=".83">
+                  <stop stop-color="#046efa"/><stop offset=".48" stop-color="#00a4ff"/><stop offset="1" stop-color="#00d16a"/>
+                </linearGradient>
+              </defs>
+              <path fill="url(#nh-pin)" d="M16 2.5A10.5 10.5 0 0 0 5.5 13c0 6.5 6.3 12.2 9.5 16q1 1.3 2 0c3.2-3.8 9.5-9.5 9.5-16A10.5 10.5 0 0 0 16 2.5"/>
+              <use href="#nh-n" x="12" y="9" width="8" height="8" color="white"/>
+            </svg>
+          </span>지도
+        </button>
+        <button type="button" class="nh-service" data-preview="웹툰">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="#02c75a" d="m4 8.5 22.3-4.1.8 8.6 3.1.5-2.7 9.8-7.6 1.5-2.8 4.5-2.6-3.5-8.9 1.7L5 21l-2.6.4L2 13l2.6-.5z"/>
+              <g fill="white" transform="rotate(-8 16 16)" font-family="Arial Black, Arial, sans-serif" font-size="7" font-weight="900" text-anchor="middle">
+                <text x="16" y="15.4">WEB</text>
+                <text x="16" y="21.3" textLength="21" lengthAdjust="spacingAndGlyphs">TOON</text>
+              </g>
+            </svg>
+          </span>웹툰
+        </button>
+        <button type="button" class="nh-service" data-preview="치지직">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <rect x="3.5" y="3.5" width="25" height="25" rx="6" fill="#050505"/>
+              <path fill="#00ffa3" d="M14 8h5l-1.7 2.6H23l-6.2 8.1h6l-2.4 4H9l6.2-8.5H10zm-4 .3h2.7L10 12.8H7.5z"/>
+            </svg>
+          </span>치지직
+        </button>
+        <button type="button" class="nh-service" aria-label="더보기" aria-expanded="false" aria-controls="nh-menu">
+          <span class="nh-tile">
+            <svg viewBox="0 0 32 32" fill="#a2a9b4" aria-hidden="true">
+              <circle cx="9.5" cy="16" r="1.65"/><circle cx="16" cy="16" r="1.65"/><circle cx="22.5" cy="16" r="1.65"/>
+            </svg>
+          </span>
+        </button>
+        <button type="button" class="nh-service" data-preview="서울사이버대학">
+          <span class="nh-tile nh-academy">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#nh-academy" width="32" height="32"/></svg>
+            <span class="nh-ad-badge" aria-label="광고">AD</span>
+          </span>서울사이버대학
+        </button>
+      </nav>
+
+      <div id="nh-menu" class="nh-panel" hidden>
+        <strong>전체 서비스</strong>
+        <button type="button" class="nh-close" aria-label="서비스 메뉴 닫기">×</button>
+        <div class="nh-directory">
+          <button type="button" data-preview="사전">사전</button>
+          <button type="button" data-preview="지식iN">지식iN</button>
+          <button type="button" data-preview="날씨">날씨</button>
+          <button type="button" data-preview="스포츠">스포츠</button>
+          <button type="button" data-preview="네이버TV">네이버TV</button>
+          <button type="button" data-preview="영화">영화</button>
+          <button type="button" data-preview="MYBOX">MYBOX</button>
+          <button type="button" data-preview="캘린더">캘린더</button>
+        </div>
+      </div>
+
+      <button type="button" class="nh-banner" data-preview="서울사이버대 지원하기">
+        <span class="nh-ad-copy">
+          49개 최다학과, 전공 모집
+          <span><span class="nh-ad-badge" aria-label="광고">AD</span>서울사이버대 지원하기</span>
+        </span>
+        <img src="assets/seoul-cyber-model.svg" width="94" height="77" alt="">
+        <svg class="nh-ad-fallback" width="94" height="77" viewBox="0 0 94 77" aria-hidden="true" hidden>
+          <circle cx="52" cy="39" r="38" fill="#e6f8f0"/>
+          <circle cx="52" cy="39" r="29" fill="#00a85d"/>
+          <use href="#nh-academy" x="28" y="15" width="48" height="48"/>
+        </svg>
+      </button>
+      <div id="nh-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    </header>
+
+    <main id="container" class="naver-container">
+      <div id="main-left" class="main-left">
+        <section id="slot-left-ad"></section>
+        <section id="slot-newsstand"></section>
+        <section id="slot-shopping-rec"></section>
+      </div>
+      <aside id="main-right" class="main-right">
+        <section id="slot-right-profile"></section>
+        <section id="slot-right-widgets"></section>
+      </aside>
+    </main>
+  </div>
+  <script src="js/mock-data.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/left-column.js"></script>
+  <script src="js/right-column.js"></script>
+</body>
+</html>
